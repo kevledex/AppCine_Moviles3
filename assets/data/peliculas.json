@@ -1,0 +1,346 @@
+[
+  {
+    "id": 1,
+    "slug": "clayface",
+    "titulo": "Clayface",
+    "generos": [
+      "Terror",
+      "Suspenso",
+      "Drama"
+    ],
+    "duracion": 110,
+    "clasificacion": "16+",
+    "sinopsis": "Matt Hagen, una estrella de Hollywood desfigurada por un criminal, recurre a un tratamiento experimental que restaura su apariencia, pero altera su mente y lo convierte gradualmente en una criatura consumida por la venganza personal.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-clayface.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=Jj1jZY2Am-U"
+  },
+  {
+    "id": 2,
+    "slug": "digger",
+    "titulo": "Digger",
+    "generos": [
+      "Comedia",
+      "Drama"
+    ],
+    "duracion": 96,
+    "clasificacion": "Todo público",
+    "sinopsis": "Digger Rockwell, uno de los hombres más poderosos del mundo, provoca una catástrofe global y emprende una misión desesperada para demostrar que puede salvar a la humanidad antes de que todo quede destruido al mundo.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-digger.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=9zPdLpJwixs"
+  },
+  {
+    "id": 3,
+    "slug": "doomsday",
+    "titulo": "Doomsday",
+    "generos": [
+      "Acción",
+      "Ciencia Ficción",
+      "Aventura"
+    ],
+    "duracion": 124,
+    "clasificacion": "14+",
+    "sinopsis": "Héroes de tres universos distintos convergen cuando una amenaza existencial pone en peligro toda la realidad, obligándolos a enfrentar sus diferencias mientras el Doctor Doom emerge como una figura central decisiva del también conflicto multiversal.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-doomsday.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=lAr_uspgHm8"
+  },
+  {
+    "id": 4,
+    "slug": "dune-parte-tres",
+    "titulo": "Dune: Parte Tres",
+    "generos": [
+      "Ciencia Ficción",
+      "Aventura",
+      "Acción"
+    ],
+    "duracion": 140,
+    "clasificacion": "14+",
+    "sinopsis": "Casi veinte años después de tomar el control del Imperio, Paul Atreides gobierna como emperador, enfrentando rebeliones, viejos aliados, nuevas amenazas y una conspiración relacionada con Chani mientras lucha contra las consecuencias de su poder.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-dune-3.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=Bv3Odij90K4"
+  },
+  {
+    "id": 5,
+    "slug": "forgotten-island",
+    "titulo": "Forgotten Island",
+    "generos": [
+      "Animación",
+      "Aventura",
+      "Fantasía"
+    ],
+    "duracion": 109,
+    "clasificacion": "7+",
+    "sinopsis": "Jo y Raissa llegan accidentalmente a la fantástica isla de Nakali, donde encuentran criaturas míticas y descubren que regresar a casa podría costarles los recuerdos de toda su amistad, obligándolas a encontrar otra salida juntas.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-forgotten-island.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=8cI5Bl-v-p8"
+  },
+  {
+    "id": 6,
+    "slug": "godzilla-minus-zero",
+    "titulo": "Godzilla Minus Zero",
+    "generos": [
+      "Ciencia Ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "duracion": 135,
+    "clasificacion": "12+",
+    "sinopsis": "Dos años después de la devastación anterior, Japón intenta reconstruirse cuando una nueva amenaza golpea al país y Godzilla regresa para desencadenar otra calamidad, poniendo nuevamente a prueba seriamente la resistencia de sus habitantes japoneses.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-godzilla-minus-zero.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=kw0YhiqOPFg"
+  },
+  {
+    "id": 7,
+    "slug": "the-hunger-games-amanecer",
+    "titulo": "Los Juegos del Hambre: Amanecer en la Cosecha",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Ciencia Ficción"
+    ],
+    "duracion": 158,
+    "clasificacion": "14+",
+    "sinopsis": "Veinticuatro años antes de Katniss, el joven Haymitch Abernathy participa en los quincuagésimos Juegos del Hambre, conocidos como el Segundo Vasallaje de los Veinticinco, enfrentando una arena brutal y un sistema despiadado de control total.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-hunger-games.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=fS35YSjopjE"
+  },
+  {
+    "id": 8,
+    "slug": "resident-evil",
+    "titulo": "Resident Evil: Noche Cero",
+    "generos": [
+      "Terror",
+      "Acción",
+      "Suspenso"
+    ],
+    "duracion": 95,
+    "clasificacion": "18+",
+    "sinopsis": "Bryan, un repartidor sin experiencia especial, llega a Raccoon City y queda atrapado durante un brote biológico. Mientras la infección transforma la ciudad, debe sobrevivir y encontrar una salida antes de que sea demasiado tarde.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-resident-evil.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=8iKTeIV2xgE"
+  },
+  {
+    "id": 9,
+    "slug": "street-fighter",
+    "titulo": "Street Fighter",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Suspenso"
+    ],
+    "duracion": 119,
+    "clasificacion": "12+",
+    "sinopsis": "En 1993, Ryu y Ken vuelven a combatir cuando Chun-Li los recluta para el Torneo de Guerreros Mundiales, una competencia brutal que oculta una conspiración mortal y los obliga a enfrentar sus conflictos del pasado.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-street-fighter.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=xbnII58WyxE"
+  },
+  {
+    "id": 10,
+    "slug": "wildwood",
+    "titulo": "Wildwood",
+    "generos": [
+      "Animación",
+      "Aventura",
+      "Fantasía"
+    ],
+    "duracion": 140,
+    "clasificacion": "7+",
+    "sinopsis": "Cuando los cuervos secuestran a su hermano pequeño, Prue McKeel se adentra junto a Curtis en un bosque encantado cerca de Portland, donde animales parlantes, bandidos y fuerzas mágicas complican su misión de rescate desesperada.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-wildwood.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dtr5JL1zkiM"
+  },
+  {
+    "id": 11,
+    "slug": "angry-birds-3",
+    "titulo": "Angry Birds 3",
+    "generos": [
+      "Animación",
+      "Comedia",
+      "Aventura"
+    ],
+    "duracion": 96,
+    "clasificacion": "Todo público",
+    "sinopsis": "Red enfrenta su mayor desafío mientras intenta adaptarse a la paternidad de tres polluelos y, al mismo tiempo, salvar nuevamente al mundo, contando con la ayuda de Chuck, Bomb y los cerdos una vez más.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-angry-birds-3.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=qI_JqLRJh74"
+  },
+  {
+    "id": 12,
+    "slug": "coyote-vs-acme",
+    "titulo": "Coyote vs Acme",
+    "generos": [
+      "Comedia",
+      "Animación",
+      "Aventura"
+    ],
+    "duracion": 103,
+    "clasificacion": "7+",
+    "sinopsis": "Después de décadas sufriendo productos defectuosos de ACME, Wile E. Coyote decide demandar a la corporación y se une al abogado Kevin Avery para enfrentarse en tribunales a sus poderosos representantes legales de la empresa.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-coyote-vs-acme.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=Yj-Nm47IW9k"
+  },
+  {
+    "id": 13,
+    "slug": "el-corazon-de-la-bestia",
+    "titulo": "El Corazón de la Bestia",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Drama"
+    ],
+    "duracion": 111,
+    "clasificacion": "16+",
+    "sinopsis": "Tras un accidente aéreo en Alaska, el oficial de Fuerzas Especiales James Belmont y su perro de combate Odin quedan aislados en la naturaleza, luchando juntos contra condiciones extremas para sobrevivir y regresar a casa.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-el-corazon-de-la-bestia.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=OAGoEmCirOY"
+  },
+  {
+    "id": 14,
+    "slug": "el-gato-con-sombrero",
+    "titulo": "El Gato con Sombrero",
+    "generos": [
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "duracion": 88,
+    "clasificacion": "Todo público",
+    "sinopsis": "El Gato con Sombrero recibe la misión de alegrar a Gabby y Sebastián, dos hermanos afectados por una mudanza. Sus travesuras mágicas desatan el caos mientras intenta cumplir el encargo sin perder su sombrero mágico.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-el-gato-con-sombrero.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=6HRWxu2VHvA"
+  },
+  {
+    "id": 15,
+    "slug": "endgame-encore",
+    "titulo": "Endgame Encore",
+    "generos": [
+      "Superhéroes",
+      "Acción",
+      "Ciencia Ficción"
+    ],
+    "duracion": 149,
+    "clasificacion": "12+",
+    "sinopsis": "Tras la devastación causada por Thanos, los héroes supervivientes deben superar sus pérdidas y volver a reunirse para restaurar el equilibrio del universo, recuperar a quienes desaparecieron y afrontar el enfrentamiento que cambió su historia.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-endgame-encore.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=HD39SsQ4Msc"
+  },
+  {
+    "id": 16,
+    "slug": "hechizos-bienvenidos-a-hexe",
+    "titulo": "Hechizos: Bienvenidos a Hexe",
+    "generos": [
+      "Animación",
+      "Fantasía",
+      "Aventura"
+    ],
+    "duracion": 103,
+    "clasificacion": "7+",
+    "sinopsis": "Billie, una adolescente impulsiva, descubre que posee poderes mágicos y viaja hasta el reino de las brujas llamado Hexe junto a su madre Alice, donde ambas desentierran secretos familiares capaces de cambiar ese mundo mágico.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-hechizos-bienvenidos-a-hexe.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=9NpBMpYzZaw"
+  },
+  {
+    "id": 17,
+    "slug": "la-guerra-de-los-ultimos",
+    "titulo": "La Guerra de los Últimos",
+    "generos": [
+      "Ciencia Ficción",
+      "Drama",
+      "Suspenso"
+    ],
+    "duracion": 137,
+    "clasificacion": "14+",
+    "sinopsis": "En un mundo devastado por un virus que casi exterminó a la humanidad, el piloto Hig sobrevive junto a su perro y su amigo, mientras explora territorios peligrosos dominados por carroñeros llamados los Segadores errantes.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-la-guerra-de-los-ultimos.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=8E1pkrmZQ0o"
+  },
+  {
+    "id": 18,
+    "slug": "la-noche-del-demonio",
+    "titulo": "La Noche del Demonio: Están Entre Nosotros",
+    "generos": [
+      "Terror",
+      "Suspenso",
+      "Misterio"
+    ],
+    "duracion": 110,
+    "clasificacion": "18+",
+    "sinopsis": "Gemma, una joven madre, descubre que puede viajar al Más Allá y regresar con entidades sobrenaturales. Cuando una presencia maligna descubre su habilidad, los demonios convierten su mundo en un aterrador campo de juego peligroso.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-la-noche-del-demonio.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=lJA355ncZD4"
+  },
+  {
+    "id": 19,
+    "slug": "spiderman-un-nuevo-dia",
+    "titulo": "Spider-Man: Un Nuevo Día",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Ciencia Ficción"
+    ],
+    "duracion": 145,
+    "clasificacion": "12+",
+    "sinopsis": "Peter Parker combate el crimen a tiempo completo en un mundo que olvidó su identidad. La presión provoca una transformación incontrolable que podría ser su única oportunidad para detener una amenaza invisible en la ciudad.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-spiderman-un-nuevo-dia.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=QXibcL7-XbU"
+  },
+  {
+    "id": 20,
+    "slug": "tadeo-explorador",
+    "titulo": "Tadeo el Explorador Perdido",
+    "generos": [
+      "Animación",
+      "Aventura",
+      "Comedia"
+    ],
+    "duracion": 94,
+    "clasificacion": "Todo público",
+    "sinopsis": "Tadeo, ahora padre de la pequeña Oli, persigue a la Momia a través de distintas épocas después de que una lámpara mágica altere el pasado, obligándolo a proteger a Oli mientras intenta restaurar la historia.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-tadeo-explorador.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=y3lsN2ldXgs"
+  },
+  {
+    "id": 21,
+    "slug": "toy-story-5",
+    "titulo": "Toy Story 5",
+    "generos": [
+      "Animación",
+      "Aventura",
+      "Comedia"
+    ],
+    "duracion": 102,
+    "clasificacion": "Todo público",
+    "sinopsis": "Woody, Buzz y Jessie enfrentan una nueva amenaza cuando Lilypad, una tableta tecnológica, llega a la habitación de Bonnie con ideas propias sobre cómo debería jugar la niña, poniendo en duda el papel de ellos.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-toy-story-5.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=s_qpMMkvHYE"
+  },
+  {
+    "id": 22,
+    "slug": "whalefall",
+    "titulo": "Whalefall",
+    "generos": [
+      "Suspenso",
+      "Drama",
+      "Aventura"
+    ],
+    "duracion": 98,
+    "clasificacion": "14+",
+    "sinopsis": "Tras la muerte de su padre, Jay Gardiner se sumerge frente a California para buscar sus restos, pero una enorme ballena lo traga. Con una hora de oxígeno, deberá usar las enseñanzas paternas para escapar.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-whalefall.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=L9u6ytdJokM"
+  },
+  {
+    "id": 23,
+    "slug": "zona-cero",
+    "titulo": "Zona cero (Colony)",
+    "generos": [
+      "Acción",
+      "Terror",
+      "Suspenso"
+    ],
+    "duracion": 116,
+    "clasificacion": "16+",
+    "sinopsis": "Durante una conferencia de biotecnología, un virus de rápida mutación se libera y sella el edificio. Un grupo de sobrevivientes debe escapar mientras los infectados evolucionan de formas impredecibles y cada minuto cambia las reglas.",
+    "imagen": "https://cines-datos-api.kevinledesma014.workers.dev/images/peliculas/pelicula-zona-cero.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=_Ru4_LzLg_E"
+  }
+]
