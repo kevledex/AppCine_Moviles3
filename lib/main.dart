@@ -1,16 +1,29 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:appcine_moviles3/screens/HomeScreen.dart';
+import 'package:appcine_moviles3/screens/LoginScreen.dart';
+import 'package:appcine_moviles3/screens/AppPrincipal.dart';
+import 'package:appcine_moviles3/screens/RegistroScreen.dart';
 
-void main() {
-  runApp(const MainApp());
+void main(){
+  runApp(AppNavegador());
 }
 
-class MainApp extends StatelessWidget {
-  const MainApp({super.key});
+class AppNavegador extends StatelessWidget {
+  const AppNavegador({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
-      home: Scaffold(body: Center(child: Text('Hello World!'))),
+    return MaterialApp(
+
+initialRoute: "/",
+
+      routes:{
+        '/':(context) => HomeScreen(),
+        '/login':(context) => LoginScreen(),
+        '/registro':(context) => RegistroScreen(),
+        '/principal': (context) => AppPrincipal(),
+
+      }
     );
   }
 }
