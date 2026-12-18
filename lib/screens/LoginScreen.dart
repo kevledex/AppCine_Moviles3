@@ -1,6 +1,6 @@
 import '../Usuario.dart';
-import 'package:material_ui/material_ui.dart';
 
+import 'package:material_ui/material_ui.dart';
 
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
@@ -25,12 +25,7 @@ class LoginScreen extends StatelessWidget {
 
           child: Column(
             children: [
-
-              Icon(
-                Icons.account_circle,
-                color: dorado,
-                size: 90,
-              ),
+              Icon(Icons.account_circle, color: dorado, size: 90),
 
               SizedBox(height: 20),
 
@@ -78,7 +73,6 @@ class LoginScreen extends StatelessWidget {
                   style: TextStyle(color: Colors.white70),
                 ),
               ),
-
             ],
           ),
         ),
@@ -122,40 +116,28 @@ Widget inputContraseniaLogin() {
 
 // Función para iniciar sesión
 void iniciarSesion(context) {
-
   bool encontrado = false;
 
-  if (_correoLogin.text.isEmpty ||
-      _contraseniaLogin.text.isEmpty) {
-
-    ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(content: Text("Completa todos los campos")),
-    );
-
+  if (_correoLogin.text.isEmpty || _contraseniaLogin.text.isEmpty) {
+    ScaffoldMessenger.of(context)
+        .showSnackBar(SnackBar(content: Text("Completa todos los campos")));
   } else {
-
     for (int i = 0; i < usuarios.length; i++) {
-
       if (usuarios[i].correo == _correoLogin.text &&
           usuarios[i].contrasenia == _contraseniaLogin.text) {
-
         encontrado = true;
       }
     }
 
     if (encontrado) {
-
       _correoLogin.clear();
       _contraseniaLogin.clear();
 
-      Navigator.pushReplacementNamed(context, '/principal');
-
+      Navigator.pushReplacementNamed(context, '/catalogo');
     } else {
-
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(content: Text("Correo o contraseña incorrectos")),
       );
-
     }
   }
 }
