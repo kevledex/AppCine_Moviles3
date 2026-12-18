@@ -1,6 +1,7 @@
-import '../Usuario.dart';
+
 import 'package:material_ui/material_ui.dart';
 
+import '../Usuario.dart';
 
 class RegistroScreen extends StatelessWidget {
   const RegistroScreen({super.key});
@@ -49,6 +50,10 @@ class RegistroScreen extends StatelessWidget {
 
               SizedBox(height: 20),
 
+              inputEdad(),
+
+              SizedBox(height: 20),
+
               inputCorreo(),
 
               SizedBox(height: 20),
@@ -65,6 +70,9 @@ class RegistroScreen extends StatelessWidget {
                   style: FilledButton.styleFrom(
                     backgroundColor: dorado,
                     foregroundColor: oscuro,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(14),
+                    ),
                   ),
                   child: Text("Registrarse"),
                 ),
@@ -90,12 +98,14 @@ class RegistroScreen extends StatelessWidget {
   }
 }
 
-// Controladores
+//Controladores
 TextEditingController _nombre = TextEditingController();
+TextEditingController _edad = TextEditingController();
 TextEditingController _correo = TextEditingController();
 TextEditingController _contrasenia = TextEditingController();
+ValueNotifier<bool> _mostrarContrasenia = ValueNotifier(false);
 
-// Campos de texto
+
 Widget inputNombre() {
   return TextField(
     controller: _nombre,
@@ -104,6 +114,20 @@ Widget inputNombre() {
       labelText: "Nombre",
       labelStyle: TextStyle(color: Color(0xFFD6B15D)),
       prefixIcon: Icon(Icons.person, color: Color(0xFFD6B15D)),
+      border: OutlineInputBorder(),
+    ),
+  );
+}
+
+Widget inputEdad() {
+  return TextField(
+    controller: _edad,
+    keyboardType: TextInputType.number,
+    style: TextStyle(color: Colors.white),
+    decoration: InputDecoration(
+      labelText: "Edad",
+      labelStyle: TextStyle(color: Color(0xFFD6B15D)),
+      prefixIcon: Icon(Icons.calendar_today, color: Color(0xFFD6B15D)),
       border: OutlineInputBorder(),
     ),
   );
@@ -124,23 +148,44 @@ Widget inputCorreo() {
 }
 
 Widget inputContrasenia() {
-  return TextField(
-    controller: _contrasenia,
-    obscureText: true,
-    style: TextStyle(color: Colors.white),
-    decoration: InputDecoration(
-      labelText: "Contraseña",
-      labelStyle: TextStyle(color: Color(0xFFD6B15D)),
-      prefixIcon: Icon(Icons.lock, color: Color(0xFFD6B15D)),
-      border: OutlineInputBorder(),
-    ),
+  return ValueListenableBuilder<bool>(
+    valueListenable: _mostrarContrasenia,
+
+    builder: (context, mostrar, child) {
+      return TextField(
+        controller: _contrasenia,
+        obscureText: !mostrar,
+        style: TextStyle(color: Colors.white),
+
+        decoration: InputDecoration(
+          labelText: "Contraseña",
+          labelStyle: TextStyle(color: Color(0xFFD6B15D)),
+          prefixIcon: Icon(Icons.lock, color: Color(0xFFD6B15D)),
+
+          suffixIcon: IconButton(
+            onPressed: () {
+              _mostrarContrasenia.value = !_mostrarContrasenia.value;
+            },
+            icon: Icon(
+              mostrar ? Icons.visibility_off : Icons.visibility,
+              color: Color(0xFFD6B15D),
+            ),
+          ),
+
+          border: OutlineInputBorder(),
+        ),
+      );
+    },
   );
 }
 
-// Función para registrar usuarios
+//Función para registrar usuarios
 void registrar(context) {
 
+  int? edad = int.tryParse(_edad.text);
+
   if (_nombre.text.isEmpty ||
+      _edad.text.isEmpty ||
       _correo.text.isEmpty ||
       _contrasenia.text.isEmpty) {
 
@@ -148,12 +193,19 @@ void registrar(context) {
       SnackBar(content: Text("Completa todos los campos")),
     );
 
+  } else if (edad == null || edad <= 0) {
+
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text("Ingresa una edad válida")),
+    );
+
   } else {
 
     bool existe = false;
 
     for (var usuario in usuarios) {
-      if (usuario.correo == _correo.text) {
+
+      if (usuario.correo.toLowerCase() == _correo.text.trim().toLowerCase()) {
         existe = true;
       }
     }
@@ -169,14 +221,18 @@ void registrar(context) {
       usuarios.add(
         Usuario(
           _nombre.text,
+          edad,
           _correo.text,
           _contrasenia.text,
         ),
       );
 
       _nombre.clear();
+      _edad.clear();
       _correo.clear();
       _contrasenia.clear();
+
+      _mostrarContrasenia.value = false;
 
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(content: Text("Registro exitoso")),

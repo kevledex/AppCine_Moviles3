@@ -1,9 +1,10 @@
-import '../Usuario.dart';
-
 import 'package:material_ui/material_ui.dart';
+
+import '../Usuario.dart';
 
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
+
 
   static const Color dorado = Color(0xFFD6B15D);
   static const Color oscuro = Color(0xFF080D16);
@@ -25,7 +26,12 @@ class LoginScreen extends StatelessWidget {
 
           child: Column(
             children: [
-              Icon(Icons.account_circle, color: dorado, size: 90),
+
+              Icon(
+                Icons.account_circle,
+                color: dorado,
+                size: 90,
+              ),
 
               SizedBox(height: 20),
 
@@ -57,6 +63,9 @@ class LoginScreen extends StatelessWidget {
                   style: FilledButton.styleFrom(
                     backgroundColor: dorado,
                     foregroundColor: oscuro,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(14),
+                    ),
                   ),
                   child: Text("Ingresar"),
                 ),
@@ -73,6 +82,7 @@ class LoginScreen extends StatelessWidget {
                   style: TextStyle(color: Colors.white70),
                 ),
               ),
+
             ],
           ),
         ),
@@ -84,8 +94,9 @@ class LoginScreen extends StatelessWidget {
 // Controladores
 TextEditingController _correoLogin = TextEditingController();
 TextEditingController _contraseniaLogin = TextEditingController();
+ValueNotifier<bool> _mostrarContraseniaLogin = ValueNotifier(false);
 
-// Campos de texto
+
 Widget inputCorreoLogin() {
   return TextField(
     controller: _correoLogin,
@@ -101,43 +112,78 @@ Widget inputCorreoLogin() {
 }
 
 Widget inputContraseniaLogin() {
-  return TextField(
-    controller: _contraseniaLogin,
-    obscureText: true,
-    style: TextStyle(color: Colors.white),
-    decoration: InputDecoration(
-      labelText: "Contraseña",
-      labelStyle: TextStyle(color: Color(0xFFD6B15D)),
-      prefixIcon: Icon(Icons.lock, color: Color(0xFFD6B15D)),
-      border: OutlineInputBorder(),
-    ),
+  return ValueListenableBuilder<bool>(
+    valueListenable: _mostrarContraseniaLogin,
+
+    builder: (context, mostrar, child) {
+      return TextField(
+        controller: _contraseniaLogin,
+        obscureText: !mostrar,
+        style: TextStyle(color: Colors.white),
+
+        decoration: InputDecoration(
+          labelText: "Contraseña",
+          labelStyle: TextStyle(color: Color(0xFFD6B15D)),
+          prefixIcon: Icon(Icons.lock, color: Color(0xFFD6B15D)),
+
+          suffixIcon: IconButton(
+            onPressed: () {
+              _mostrarContraseniaLogin.value =
+                  !_mostrarContraseniaLogin.value;
+            },
+            icon: Icon(
+              mostrar ? Icons.visibility_off : Icons.visibility,
+              color: Color(0xFFD6B15D),
+            ),
+          ),
+
+          border: OutlineInputBorder(),
+        ),
+      );
+    },
   );
 }
 
-// Función para iniciar sesión
+//Función para iniciar sesión
 void iniciarSesion(context) {
+
   bool encontrado = false;
 
-  if (_correoLogin.text.isEmpty || _contraseniaLogin.text.isEmpty) {
-    ScaffoldMessenger.of(context)
-        .showSnackBar(SnackBar(content: Text("Completa todos los campos")));
+  if (_correoLogin.text.isEmpty ||
+      _contraseniaLogin.text.isEmpty) {
+
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text("Completa todos los campos")),
+    );
+
   } else {
+
     for (int i = 0; i < usuarios.length; i++) {
-      if (usuarios[i].correo == _correoLogin.text &&
+
+      if (usuarios[i].correo.toLowerCase() ==
+              _correoLogin.text.trim().toLowerCase() &&
           usuarios[i].contrasenia == _contraseniaLogin.text) {
+
         encontrado = true;
+        break;
       }
     }
 
     if (encontrado) {
+
       _correoLogin.clear();
       _contraseniaLogin.clear();
 
-      Navigator.pushReplacementNamed(context, '/catalogo');
+      _mostrarContraseniaLogin.value = false;
+
+      Navigator.pushReplacementNamed(context, '/principal');
+
     } else {
+
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(content: Text("Correo o contraseña incorrectos")),
       );
+
     }
   }
 }

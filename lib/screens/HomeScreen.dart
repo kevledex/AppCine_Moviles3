@@ -3,7 +3,6 @@ import 'package:material_ui/material_ui.dart';
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
-  // Colores de aplicación
   static const Color dorado = Color(0xFFD6B15D);
   static const Color oscuro = Color(0xFF080D16);
 
@@ -14,7 +13,6 @@ class HomeScreen extends StatelessWidget {
         fit: StackFit.expand,
         children: [
 
-          // Fondo y filtro oscuro
           Image.asset(
             'assets/images/bannerFondo.jpeg',
             fit: BoxFit.cover,
@@ -34,7 +32,6 @@ class HomeScreen extends StatelessWidget {
             ),
           ),
 
-          // Contenido principal
           SafeArea(
             child: Center(
               child: SingleChildScrollView(
@@ -46,7 +43,6 @@ class HomeScreen extends StatelessWidget {
                   mainAxisSize: MainAxisSize.min,
                   children: [
 
-                    // Logo y bienvenida
                     Image.asset(
                       'assets/images/logo.png',
                       width: 145,
@@ -81,7 +77,7 @@ class HomeScreen extends StatelessWidget {
 
                     const SizedBox(height: 55),
 
-                    // Botones de navegación
+                    //Botones de navegación
                     SizedBox(
                       width: double.infinity,
                       height: 55,
